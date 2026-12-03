@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1b1546" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="ArtLab 失控的梦境：把一段梦变成一场三章、七幅概念图的虚拟展览。"
+    />
+    <title>失控的梦境 · ArtLab 虚拟策展工作室</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- 首图用 WebP 预加载；PNG 留作老浏览器兜底，不必预载（省 1.8MB） -->
+    <link rel="preload" as="image" href="./assets/exhibition/01_cover.webp" type="image/webp" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="./fonts/noto-serif-sc-400.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="./fonts/noto-serif-sc-600.woff2"
+      crossorigin
+    />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #1b1546;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-CRQxYELW.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B5HGjDEf.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
